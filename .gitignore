@@ -1,0 +1,34 @@
+# Environment & Secrets
+.env
+.env.local
+*.key
+.streamlit/secrets.toml
+secrets.toml
+
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+ENV/
+env/
+
+# Database & Local State
+database/*.db
+database/*.sqlite
+database/*.sqlite3
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,468 @@
+{
+  "metadata": {
+    "country": "Pakistan",
+    "dataset_version": "1.0",
+    "note": "Curated educational dataset of Pakistani tourist destinations. Sample cost indicators are approximate estimates in PKR and do not represent live prices."
+  },
+  "destinations": [
+    {
+      "id": "hunza",
+      "name": "Hunza",
+      "region": "Gilgit-Baltistan",
+      "category": "Mountain Valley",
+      "latitude": 36.3167,
+      "longitude": 74.6500,
+      "elevation_m": 2438,
+      "best_season": "April - October",
+      "travel_styles": ["Nature", "Adventure", "Cultural", "Photography", "Relaxation"],
+      "interests": ["Mountains", "Hiking", "Historical places", "Photography", "Culture", "Nature"],
+      "description": "Renowned high-altitude valley along the Karakoram Highway framed by Rakaposhi and Ultar Sar, famous for ancient forts, apricot blossoms, and warm Wakhi/Burusho hospitality.",
+      "attractions": [
+        {"name": "Baltit Fort", "category": "Historical", "lat": 36.3256, "lon": 74.6703, "est_entry_pkr": 1000, "duration_hrs": 2.0},
+        {"name": "Altit Fort & Royal Garden", "category": "Historical", "lat": 36.3150, "lon": 74.6808, "est_entry_pkr": 1000, "duration_hrs": 2.0},
+        {"name": "Attabad Lake", "category": "Lake", "lat": 36.3075, "lon": 74.8244, "est_entry_pkr": 500, "duration_hrs": 2.5},
+        {"name": "Eagle's Nest (Duikar)", "category": "Viewpoint", "lat": 36.3239, "lon": 74.6897, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Passu Cones & Hussaini Suspension Bridge", "category": "Adventure", "lat": 36.4250, "lon": 74.8800, "est_entry_pkr": 300, "duration_hrs": 3.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 6500, "standard": 12000, "luxury": 26000},
+      "image": "hunza.svg"
+    },
+    {
+      "id": "skardu",
+      "name": "Skardu",
+      "region": "Gilgit-Baltistan",
+      "category": "Mountain Valley",
+      "latitude": 35.2971,
+      "longitude": 75.6333,
+      "elevation_m": 2228,
+      "best_season": "May - October",
+      "travel_styles": ["Adventure", "Nature", "Photography", "Luxury"],
+      "interests": ["Mountains", "Lakes", "Hiking", "Photography", "Adventure", "Nature"],
+      "description": "Gateway to K2 and the Baltoro Glacier, offering turquoise alpine lakes, cold deserts, and dramatic Karakoram peaks.",
+      "attractions": [
+        {"name": "Shangrila Resort & Lower Kachura Lake", "category": "Lake", "lat": 35.4267, "lon": 75.4547, "est_entry_pkr": 1500, "duration_hrs": 2.5},
+        {"name": "Upper Kachura Lake", "category": "Lake", "lat": 35.4461, "lon": 75.4458, "est_entry_pkr": 300, "duration_hrs": 2.5},
+        {"name": "Deosai National Park", "category": "Wildlife & Plateau", "lat": 35.0289, "lon": 75.4856, "est_entry_pkr": 1000, "duration_hrs": 5.0},
+        {"name": "Sarfaranga Cold Desert", "category": "Landscape", "lat": 35.3358, "lon": 75.7022, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Shigar Fort", "category": "Historical", "lat": 35.4253, "lon": 75.7478, "est_entry_pkr": 1200, "duration_hrs": 2.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 7000, "standard": 13500, "luxury": 28000},
+      "image": "skardu.svg"
+    },
+    {
+      "id": "gilgit",
+      "name": "Gilgit",
+      "region": "Gilgit-Baltistan",
+      "category": "Mountain Hub",
+      "latitude": 35.9208,
+      "longitude": 74.3080,
+      "elevation_m": 1500,
+      "best_season": "April - October",
+      "travel_styles": ["Cultural", "Adventure", "Budget", "Nature"],
+      "interests": ["Mountains", "Historical places", "Culture", "Nature", "Food"],
+      "description": "Historic Silk Road administrative hub at the confluence of the Gilgit and Hunza rivers, surrounded by rugged peaks.",
+      "attractions": [
+        {"name": "Kargah Buddha Rock Carving", "category": "Historical", "lat": 35.9103, "lon": 74.2422, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Naltar Valley", "category": "Valley", "lat": 36.1583, "lon": 74.1806, "est_entry_pkr": 500, "duration_hrs": 5.0},
+        {"name": "Confluence Point of Three Mountain Ranges", "category": "Viewpoint", "lat": 35.7525, "lon": 74.6147, "est_entry_pkr": 0, "duration_hrs": 1.0},
+        {"name": "Danyore Suspension Bridge", "category": "Adventure", "lat": 35.9153, "lon": 74.3778, "est_entry_pkr": 0, "duration_hrs": 1.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5500, "standard": 10000, "luxury": 20000},
+      "image": "gilgit.svg"
+    },
+    {
+      "id": "swat",
+      "name": "Swat",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Green Valley",
+      "latitude": 35.2227,
+      "longitude": 72.4258,
+      "elevation_m": 980,
+      "best_season": "March - October",
+      "travel_styles": ["Family", "Nature", "Adventure", "Cultural", "Budget"],
+      "interests": ["Mountains", "Lakes", "Hiking", "Historical places", "Nature", "Food"],
+      "description": "Often called the Switzerland of the East, Swat combines lush river valleys, Gandhara Buddhist heritage, and pine-clad ski slopes.",
+      "attractions": [
+        {"name": "Malam Jabba Ski Resort", "category": "Adventure", "lat": 34.7997, "lon": 72.5719, "est_entry_pkr": 1000, "duration_hrs": 4.0},
+        {"name": "Fizagat Park & Swat River", "category": "Nature", "lat": 34.7875, "lon": 72.3714, "est_entry_pkr": 200, "duration_hrs": 2.0},
+        {"name": "Swat Museum & Butkara Stupa", "category": "Historical", "lat": 34.7611, "lon": 72.3578, "est_entry_pkr": 500, "duration_hrs": 2.0},
+        {"name": "White Palace Marghazar", "category": "Historical", "lat": 34.6714, "lon": 72.3336, "est_entry_pkr": 300, "duration_hrs": 2.0},
+        {"name": "Bahrain Riverside", "category": "Valley", "lat": 35.2067, "lon": 72.5461, "est_entry_pkr": 0, "duration_hrs": 2.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5000, "standard": 9500, "luxury": 21000},
+      "image": "swat.svg"
+    },
+    {
+      "id": "kalam",
+      "name": "Kalam",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Alpine Valley",
+      "latitude": 35.4792,
+      "longitude": 72.5789,
+      "elevation_m": 2000,
+      "best_season": "May - October",
+      "travel_styles": ["Adventure", "Nature", "Family", "Photography"],
+      "interests": ["Mountains", "Lakes", "Hiking", "Nature", "Adventure"],
+      "description": "Upper Swat alpine town surrounded by dense cedar forests, rushing glacial rivers, and jeep tracks leading to Mahodand Lake.",
+      "attractions": [
+        {"name": "Mahodand Lake", "category": "Lake", "lat": 35.7136, "lon": 72.6514, "est_entry_pkr": 500, "duration_hrs": 4.5},
+        {"name": "Ushu Forest", "category": "Nature", "lat": 35.5333, "lon": 72.6333, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Boyun (Green Top)", "category": "Viewpoint", "lat": 35.4936, "lon": 72.5561, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Kundol Lake Trail", "category": "Lake", "lat": 35.3311, "lon": 72.4956, "est_entry_pkr": 0, "duration_hrs": 5.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5500, "standard": 10500, "luxury": 22000},
+      "image": "kalam.svg"
+    },
+    {
+      "id": "murree",
+      "name": "Murree",
+      "region": "Punjab",
+      "category": "Hill Station",
+      "latitude": 33.9070,
+      "longitude": 73.3943,
+      "elevation_m": 2291,
+      "best_season": "Year-round",
+      "travel_styles": ["Family", "Relaxation", "Budget"],
+      "interests": ["Mountains", "Nature", "Food", "Shopping", "Photography"],
+      "description": "Classic colonial-era hill station easily accessible from Islamabad, popular for misty pine ridges, Mall Road strolls, and winter snowfall.",
+      "attractions": [
+        {"name": "Mall Road Murree", "category": "Shopping & Food", "lat": 33.9078, "lon": 73.3917, "est_entry_pkr": 0, "duration_hrs": 2.5},
+        {"name": "Patriata (New Murree) Chairlift", "category": "Adventure", "lat": 33.8542, "lon": 73.4750, "est_entry_pkr": 1500, "duration_hrs": 3.0},
+        {"name": "Pindi Point", "category": "Viewpoint", "lat": 33.8964, "lon": 73.3775, "est_entry_pkr": 200, "duration_hrs": 1.5},
+        {"name": "Kashmir Point", "category": "Viewpoint", "lat": 33.9139, "lon": 73.4042, "est_entry_pkr": 0, "duration_hrs": 1.5}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5000, "standard": 10000, "luxury": 24000},
+      "image": "murree.svg"
+    },
+    {
+      "id": "naran",
+      "name": "Naran",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Alpine Valley",
+      "latitude": 34.9093,
+      "longitude": 73.6507,
+      "elevation_m": 2409,
+      "best_season": "May - October",
+      "travel_styles": ["Adventure", "Family", "Nature", "Photography"],
+      "interests": ["Lakes", "Mountains", "Hiking", "Adventure", "Nature"],
+      "description": "Bustling summer gateway to Lake Saif-ul-Malook and Babusar Top along the Kunhar River.",
+      "attractions": [
+        {"name": "Lake Saif-ul-Malook", "category": "Lake", "lat": 34.8764, "lon": 73.6947, "est_entry_pkr": 500, "duration_hrs": 3.5},
+        {"name": "Babusar Top", "category": "Mountain Pass", "lat": 35.1469, "lon": 74.0481, "est_entry_pkr": 0, "duration_hrs": 3.0},
+        {"name": "Lulusar Lake", "category": "Lake", "lat": 35.0836, "lon": 73.9242, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Kunhar River Rafting Point", "category": "Adventure", "lat": 34.9050, "lon": 73.6450, "est_entry_pkr": 2000, "duration_hrs": 2.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5500, "standard": 11000, "luxury": 23000},
+      "image": "naran.svg"
+    },
+    {
+      "id": "kaghan",
+      "name": "Kaghan",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Alpine Valley",
+      "latitude": 34.7785,
+      "longitude": 73.5270,
+      "elevation_m": 2040,
+      "best_season": "May - October",
+      "travel_styles": ["Nature", "Family", "Relaxation"],
+      "interests": ["Mountains", "Nature", "Hiking", "Lakes", "Food"],
+      "description": "Scenic mountain valley stretching along the Kunhar River, celebrated for pine meadows, trout cuisine, and calm riverside stays.",
+      "attractions": [
+        {"name": "Kunhar Trout Hatchery & Riverside", "category": "Nature", "lat": 34.7820, "lon": 73.5300, "est_entry_pkr": 200, "duration_hrs": 2.0},
+        {"name": "Paya Meadows Access", "category": "Hiking", "lat": 34.6180, "lon": 73.4890, "est_entry_pkr": 300, "duration_hrs": 4.0},
+        {"name": "Kaghan Bazaar", "category": "Culture & Food", "lat": 34.7780, "lon": 73.5260, "est_entry_pkr": 0, "duration_hrs": 1.5}
+      ],
+      "sample_daily_cost_pkr": {"budget": 4800, "standard": 9500, "luxury": 19000},
+      "image": "kaghan.svg"
+    },
+    {
+      "id": "chitral",
+      "name": "Chitral",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Cultural & Mountain",
+      "latitude": 35.8518,
+      "longitude": 71.7864,
+      "elevation_m": 1494,
+      "best_season": "April - October",
+      "travel_styles": ["Cultural", "Adventure", "Nature", "Photography"],
+      "interests": ["Mountains", "Culture", "Historical places", "Wildlife", "Hiking"],
+      "description": "Remote Hindu Kush valley overlooked by Tirich Mir, home to the ancient Kalasha communities, Shandur Polo Ground, and markhor sanctuaries.",
+      "attractions": [
+        {"name": "Kalash Valleys (Bumburet)", "category": "Culture", "lat": 35.6911, "lon": 71.6639, "est_entry_pkr": 500, "duration_hrs": 5.0},
+        {"name": "Chitral Gol National Park", "category": "Wildlife", "lat": 35.9150, "lon": 71.7200, "est_entry_pkr": 800, "duration_hrs": 3.5},
+        {"name": "Shahi Qila (Chitral Fort)", "category": "Historical", "lat": 35.8553, "lon": 71.7897, "est_entry_pkr": 300, "duration_hrs": 1.5},
+        {"name": "Garam Chashma Springs", "category": "Relaxation", "lat": 35.9958, "lon": 71.5567, "est_entry_pkr": 500, "duration_hrs": 3.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 6000, "standard": 11500, "luxury": 24000},
+      "image": "chitral.svg"
+    },
+    {
+      "id": "islamabad",
+      "name": "Islamabad",
+      "region": "Islamabad Capital Territory",
+      "category": "Capital City",
+      "latitude": 33.6844,
+      "longitude": 73.0479,
+      "elevation_m": 540,
+      "best_season": "October - April",
+      "travel_styles": ["Family", "Relaxation", "Cultural", "Luxury"],
+      "interests": ["Historical places", "Hiking", "Food", "Nature", "Shopping", "Culture"],
+      "description": "Leafy capital city nestled against the Margalla Hills, featuring Faisal Mosque, heritage museums, and scenic hiking trails.",
+      "attractions": [
+        {"name": "Faisal Mosque", "category": "Cultural", "lat": 33.7295, "lon": 73.0372, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Daman-e-Koh & Margalla Trail 3/5", "category": "Hiking & Viewpoint", "lat": 33.7391, "lon": 73.0558, "est_entry_pkr": 0, "duration_hrs": 3.0},
+        {"name": "Pakistan Monument & Lok Virsa Museum", "category": "Historical", "lat": 33.6934, "lon": 73.0683, "est_entry_pkr": 500, "duration_hrs": 2.5},
+        {"name": "Rawal Lake View Park", "category": "Lake", "lat": 33.6994, "lon": 73.1244, "est_entry_pkr": 200, "duration_hrs": 2.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5500, "standard": 11000, "luxury": 28000},
+      "image": "islamabad.svg"
+    },
+    {
+      "id": "lahore",
+      "name": "Lahore",
+      "region": "Punjab",
+      "category": "Heritage & Food City",
+      "latitude": 31.5204,
+      "longitude": 74.3587,
+      "elevation_m": 217,
+      "best_season": "October - March",
+      "travel_styles": ["Cultural", "Family", "Budget", "Luxury"],
+      "interests": ["Historical places", "Food", "Culture", "Shopping", "Photography"],
+      "description": "Cultural heart of Pakistan, celebrated for Mughal architecture, the Walled City, vibrant bazaars, and legendary Punjabi cuisine.",
+      "attractions": [
+        {"name": "Badshahi Mosque", "category": "Historical", "lat": 31.5880, "lon": 74.3105, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Lahore Fort (Shahi Qila)", "category": "Historical", "lat": 31.5889, "lon": 74.3156, "est_entry_pkr": 500, "duration_hrs": 2.5},
+        {"name": "Shalimar Gardens", "category": "Historical", "lat": 31.5858, "lon": 74.3819, "est_entry_pkr": 300, "duration_hrs": 2.0},
+        {"name": "Wazir Khan Mosque & Food Street", "category": "Culture & Food", "lat": 31.5829, "lon": 74.3235, "est_entry_pkr": 0, "duration_hrs": 3.0},
+        {"name": "Wagah Border Ceremony", "category": "Cultural", "lat": 31.6047, "lon": 74.5729, "est_entry_pkr": 0, "duration_hrs": 3.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 4500, "standard": 9500, "luxury": 25000},
+      "image": "lahore.svg"
+    },
+    {
+      "id": "karachi",
+      "name": "Karachi",
+      "region": "Sindh",
+      "category": "Coastal Metropolis",
+      "latitude": 24.8607,
+      "longitude": 67.0011,
+      "elevation_m": 10,
+      "best_season": "November - March",
+      "travel_styles": ["Cultural", "Family", "Luxury", "Budget"],
+      "interests": ["Food", "Historical places", "Shopping", "Culture", "Photography"],
+      "description": "Pakistan's largest coastal city along the Arabian Sea, blending colonial heritage, beaches, seafood corridors, and bustling markets.",
+      "attractions": [
+        {"name": "Mazar-e-Quaid", "category": "Historical", "lat": 24.8754, "lon": 67.0410, "est_entry_pkr": 100, "duration_hrs": 1.5},
+        {"name": "Mohatta Palace Museum", "category": "Historical", "lat": 24.8139, "lon": 67.0328, "est_entry_pkr": 300, "duration_hrs": 2.0},
+        {"name": "Clifton & French Beach Coastline", "category": "Coastal", "lat": 24.8058, "lon": 67.0247, "est_entry_pkr": 0, "duration_hrs": 3.0},
+        {"name": "Burns Road & Port Grand Food Hub", "category": "Food", "lat": 24.8492, "lon": 66.9889, "est_entry_pkr": 500, "duration_hrs": 3.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5000, "standard": 10500, "luxury": 27000},
+      "image": "karachi.svg"
+    },
+    {
+      "id": "gwadar",
+      "name": "Gwadar",
+      "region": "Balochistan",
+      "category": "Coastal & Cliffs",
+      "latitude": 25.1264,
+      "longitude": 62.3225,
+      "elevation_m": 15,
+      "best_season": "November - March",
+      "travel_styles": ["Relaxation", "Adventure", "Photography", "Nature"],
+      "interests": ["Nature", "Photography", "Adventure", "Food", "Wildlife"],
+      "description": "Dramatic hammerhead peninsula along the Makran Coastal Highway featuring turquoise bays, mud volcanoes, and golden rock formations.",
+      "attractions": [
+        {"name": "Koh-e-Batil (Hammerhead Viewpoint)", "category": "Viewpoint", "lat": 25.1069, "lon": 62.3264, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Kund Malir & Princess of Hope (en route)", "category": "Coastal & Geology", "lat": 25.3944, "lon": 65.4750, "est_entry_pkr": 0, "duration_hrs": 3.0},
+        {"name": "Gwadar Marine Drive", "category": "Coastal", "lat": 25.1219, "lon": 62.3333, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Pishukan Sunset Beach", "category": "Coastal", "lat": 25.1086, "lon": 62.0897, "est_entry_pkr": 0, "duration_hrs": 2.5}
+      ],
+      "sample_daily_cost_pkr": {"budget": 6000, "standard": 12000, "luxury": 24000},
+      "image": "gwadar.svg"
+    },
+    {
+      "id": "ziarat",
+      "name": "Ziarat",
+      "region": "Balochistan",
+      "category": "Hill Station & Forest",
+      "latitude": 30.3822,
+      "longitude": 67.7256,
+      "elevation_m": 2543,
+      "best_season": "May - September",
+      "travel_styles": ["Relaxation", "Nature", "Family", "Cultural"],
+      "interests": ["Nature", "Historical places", "Mountains", "Hiking", "Photography"],
+      "description": "Cool highland retreat in Balochistan known for one of the world's oldest juniper forests and Quaid-e-Azam Residency.",
+      "attractions": [
+        {"name": "Quaid-e-Azam Residency", "category": "Historical", "lat": 30.3828, "lon": 67.7289, "est_entry_pkr": 200, "duration_hrs": 2.0},
+        {"name": "Ziarat Juniper Forest", "category": "Nature", "lat": 30.3910, "lon": 67.7400, "est_entry_pkr": 0, "duration_hrs": 3.0},
+        {"name": "Prospect Point", "category": "Viewpoint", "lat": 30.3650, "lon": 67.7100, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Sandeman Tangi Gorge", "category": "Hiking", "lat": 30.4050, "lon": 67.6900, "est_entry_pkr": 0, "duration_hrs": 2.5}
+      ],
+      "sample_daily_cost_pkr": {"budget": 4800, "standard": 9000, "luxury": 18000},
+      "image": "ziarat.svg"
+    },
+    {
+      "id": "fairy_meadows",
+      "name": "Fairy Meadows",
+      "region": "Gilgit-Baltistan",
+      "category": "Alpine Meadow",
+      "latitude": 35.3875,
+      "longitude": 74.5789,
+      "elevation_m": 3300,
+      "best_season": "May - September",
+      "travel_styles": ["Adventure", "Nature", "Photography"],
+      "interests": ["Mountains", "Hiking", "Photography", "Adventure", "Nature"],
+      "description": "Iconic alpine grassland perched directly beneath the towering Raikot Face of Nanga Parbat (8,126 m), reached via Raikot jeep and trek.",
+      "attractions": [
+        {"name": "Nanga Parbat Reflection Pond", "category": "Viewpoint", "lat": 35.3878, "lon": 74.5795, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Beyal Camp Trek", "category": "Hiking", "lat": 35.3560, "lon": 74.5680, "est_entry_pkr": 0, "duration_hrs": 4.0},
+        {"name": "Nanga Parbat Base Camp Trail", "category": "Adventure", "lat": 35.3180, "lon": 74.5600, "est_entry_pkr": 0, "duration_hrs": 6.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 7500, "standard": 13500, "luxury": 24000},
+      "image": "fairy_meadows.svg"
+    },
+    {
+      "id": "neelum_valley",
+      "name": "Neelum Valley",
+      "region": "Azad Jammu & Kashmir",
+      "category": "River & Alpine Valley",
+      "latitude": 34.5889,
+      "longitude": 73.9083,
+      "elevation_m": 1524,
+      "best_season": "April - October",
+      "travel_styles": ["Nature", "Family", "Adventure", "Photography"],
+      "interests": ["Mountains", "Lakes", "Hiking", "Nature", "Photography"],
+      "description": "Emerald river valley in Azad Kashmir dotted with timber villages, alpine lakes like Ratti Gali, and terraced meadows like Arang Kel.",
+      "attractions": [
+        {"name": "Keran & Neelum Riverbank", "category": "Nature", "lat": 34.6561, "lon": 73.9503, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Sharda University Ruins", "category": "Historical", "lat": 34.7931, "lon": 74.1917, "est_entry_pkr": 200, "duration_hrs": 2.0},
+        {"name": "Kel & Arang Kel Meadow", "category": "Hiking", "lat": 34.8136, "lon": 74.3414, "est_entry_pkr": 800, "duration_hrs": 5.0},
+        {"name": "Ratti Gali Lake", "category": "Lake", "lat": 34.8289, "lon": 74.0608, "est_entry_pkr": 500, "duration_hrs": 5.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5500, "standard": 10500, "luxury": 21000},
+      "image": "neelum_valley.svg"
+    },
+    {
+      "id": "shogran",
+      "name": "Shogran",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Meadow Plateau",
+      "latitude": 34.6397,
+      "longitude": 73.4578,
+      "elevation_m": 2362,
+      "best_season": "April - October",
+      "travel_styles": ["Family", "Relaxation", "Nature"],
+      "interests": ["Mountains", "Nature", "Hiking", "Photography"],
+      "description": "Lush green plateau above Kiwai offering panoramic views of Makra Peak and jeep excursions up to Siri and Paya Meadows.",
+      "attractions": [
+        {"name": "Siri Lake & Paya Meadows", "category": "Meadow", "lat": 34.6186, "lon": 73.4889, "est_entry_pkr": 500, "duration_hrs": 4.0},
+        {"name": "Makra Peak Trailhead", "category": "Hiking", "lat": 34.6020, "lon": 73.5050, "est_entry_pkr": 0, "duration_hrs": 4.5},
+        {"name": "Shogran Pine Lawn", "category": "Relaxation", "lat": 34.6400, "lon": 73.4580, "est_entry_pkr": 0, "duration_hrs": 2.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 5200, "standard": 10000, "luxury": 20000},
+      "image": "shogran.svg"
+    },
+    {
+      "id": "khunjerab_pass",
+      "name": "Khunjerab Pass",
+      "region": "Gilgit-Baltistan",
+      "category": "High Mountain Pass",
+      "latitude": 36.8510,
+      "longitude": 75.4250,
+      "elevation_m": 4693,
+      "best_season": "May - October",
+      "travel_styles": ["Adventure", "Nature", "Photography"],
+      "interests": ["Mountains", "Wildlife", "Photography", "Adventure", "Nature"],
+      "description": "Highest paved international border crossing in the world along the Karakoram Highway inside Khunjerab National Park, habitat of Marco Polo sheep.",
+      "attractions": [
+        {"name": "Khunjerab Top Monument", "category": "Mountain Pass", "lat": 36.8510, "lon": 75.4250, "est_entry_pkr": 1000, "duration_hrs": 1.5},
+        {"name": "Khunjerab National Park Wildlife Zone", "category": "Wildlife", "lat": 36.7500, "lon": 75.2000, "est_entry_pkr": 1000, "duration_hrs": 3.0},
+        {"name": "Sost Border Town", "category": "Culture", "lat": 36.6875, "lon": 74.8236, "est_entry_pkr": 0, "duration_hrs": 1.5}
+      ],
+      "sample_daily_cost_pkr": {"budget": 7000, "standard": 13000, "luxury": 25000},
+      "image": "khunjerab_pass.svg"
+    },
+    {
+      "id": "peshawar",
+      "name": "Peshawar",
+      "region": "Khyber Pakhtunkhwa",
+      "category": "Heritage & Food City",
+      "latitude": 34.0151,
+      "longitude": 71.5249,
+      "elevation_m": 359,
+      "best_season": "October - April",
+      "travel_styles": ["Cultural", "Budget", "Family"],
+      "interests": ["Historical places", "Food", "Culture", "Shopping"],
+      "description": "One of South Asia's oldest living cities, celebrated for Qissa Khwani Bazaar, Peshawar Museum, Sethi House, and rich Frontier cuisine.",
+      "attractions": [
+        {"name": "Peshawar Museum", "category": "Historical", "lat": 34.0114, "lon": 71.5608, "est_entry_pkr": 300, "duration_hrs": 2.0},
+        {"name": "Sethi Mohallah Heritage Houses", "category": "Historical", "lat": 34.0069, "lon": 71.5764, "est_entry_pkr": 200, "duration_hrs": 1.5},
+        {"name": "Qissa Khwani Bazaar & Namak Mandi", "category": "Food & Culture", "lat": 34.0086, "lon": 71.5719, "est_entry_pkr": 0, "duration_hrs": 3.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 4500, "standard": 8500, "luxury": 18000},
+      "image": "peshawar.svg"
+    },
+    {
+      "id": "multan",
+      "name": "Multan",
+      "region": "Punjab",
+      "category": "Sufi Heritage City",
+      "latitude": 30.1575,
+      "longitude": 71.5249,
+      "elevation_m": 122,
+      "best_season": "November - March",
+      "travel_styles": ["Cultural", "Budget", "Family"],
+      "interests": ["Historical places", "Culture", "Food", "Shopping", "Photography"],
+      "description": "The City of Saints, famed for blue glazed tile shrines, ancient citadel mounds, camel-skin crafts, and Sohan Halwa.",
+      "attractions": [
+        {"name": "Tomb of Shah Rukn-e-Alam", "category": "Historical", "lat": 30.1997, "lon": 71.4719, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Qila Kohna Qasim Bagh", "category": "Historical", "lat": 30.1986, "lon": 71.4706, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Hussain Agahi Bazaar", "category": "Shopping", "lat": 30.1944, "lon": 71.4744, "est_entry_pkr": 0, "duration_hrs": 2.0}
+      ],
+      "sample_daily_cost_pkr": {"budget": 4200, "standard": 8000, "luxury": 17000},
+      "image": "multan.svg"
+    },
+    {
+      "id": "quetta",
+      "name": "Quetta",
+      "region": "Balochistan",
+      "category": "Highland City",
+      "latitude": 30.1798,
+      "longitude": 66.9750,
+      "elevation_m": 1680,
+      "best_season": "April - October",
+      "travel_styles": ["Cultural", "Nature", "Family"],
+      "interests": ["Mountains", "Lakes", "Food", "Culture", "Nature"],
+      "description": "Fruit basket of Pakistan surrounded by Chiltan and Murdar mountains, serving as the gateway to Hanna Lake, Urak Valley, and Ziarat.",
+      "attractions": [
+        {"name": "Hanna Lake & Urak Valley", "category": "Lake", "lat": 30.2583, "lon": 67.0994, "est_entry_pkr": 200, "duration_hrs": 3.0},
+        {"name": "Hazarganji Chiltan National Park", "category": "Wildlife", "lat": 30.0439, "lon": 66.8475, "est_entry_pkr": 500, "duration_hrs": 3.5},
+        {"name": "Quetta Archaeological Museum", "category": "Historical", "lat": 30.1950, "lon": 67.0110, "est_entry_pkr": 200, "duration_hrs": 1.5}
+      ],
+      "sample_daily_cost_pkr": {"budget": 4800, "standard": 9000, "luxury": 19000},
+      "image": "quetta.svg"
+    },
+    {
+      "id": "gujranwala",
+      "name": "Gujranwala",
+      "region": "Punjab",
+      "category": "Heritage & Food City",
+      "latitude": 32.1877,
+      "longitude": 74.1945,
+      "elevation_m": 226,
+      "best_season": "October - March",
+      "travel_styles": ["Cultural", "Family", "Budget"],
+      "interests": ["Food", "Historical places", "Culture", "Shopping", "Photography"],
+      "description": "Historic Punjabi city celebrated as Pakistan's culinary and BBQ capital, blending Grand Trunk Road heritage, Eminabad landmarks, and lively bazaars.",
+      "attractions": [
+        {"name": "Sheranwala Bagh & Eston Clock Tower", "category": "Historical", "lat": 32.1617, "lon": 74.1883, "est_entry_pkr": 0, "duration_hrs": 1.5},
+        {"name": "Gujranwala BBQ & Food Street (G.T. Road)", "category": "Food & Culture", "lat": 32.1560, "lon": 74.1920, "est_entry_pkr": 0, "duration_hrs": 2.5},
+        {"name": "Eminabad Heritage Sites & Gurdwara Rori Sahib", "category": "Historical", "lat": 32.0419, "lon": 74.2581, "est_entry_pkr": 0, "duration_hrs": 2.0},
+        {"name": "Nishan-e-Manzil & Jinnah Park", "category": "Relaxation", "lat": 32.1922, "lon": 74.1844, "est_entry_pkr": 100, "duration_hrs": 1.5}
+      ],
+      "sample_daily_cost_pkr": {"budget": 4000, "standard": 8200, "luxury": 17500},
+      "image": "gujranwala.svg"
+    }
+  ]
+}

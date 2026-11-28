@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220">
+  <defs>
+    <linearGradient id="g_gwadar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#155E75"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="220" fill="url(#g_gwadar)"/>
+  
+        <circle cx="315" cy="64" r="26" fill="#FDE68A" opacity="0.3"/>
+        <path d="M0,152 L75,120 L135,148 L220,126 L285,154 L400,136 L400,170 L0,170 Z" fill="#0B1F3A" opacity="0.65"/>
+        <path d="M0,168 Q65,155 130,168 T260,168 T400,168 L400,240 L0,240 Z" fill="#10B981" opacity="0.55"/>
+        <path d="M0,190 Q70,178 140,190 T280,190 T400,190 L400,240 L0,240 Z" fill="#FDE68A" opacity="0.35"/>
+        
+  <rect x="18" y="18" width="145" height="24" rx="12" fill="#0B1F3A" opacity="0.72"/>
+  <text x="90" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#A7F3D0">Balochistan</text>
+  <text x="20" y="188" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Gwadar</text>
+  <text x="20" y="207" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#E2E8F0">Coastal &amp; Cliffs • 15 m</text>
+</svg>
